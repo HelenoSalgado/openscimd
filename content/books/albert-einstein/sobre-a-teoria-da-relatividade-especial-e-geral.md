@@ -20,6 +20,8 @@ Dezembro de 1916.
 
 A. Einstein.
 
+---
+
 ### Adendo à Terceira Edição
 
 Neste ano (1918), publicou-se pela editora Springer um compêndio detalhado e excelente da teoria da relatividade geral, de autoria de H. Weyl, intitulado *Raum · Zeit · Materie*[^nt2], obra calorosamente recomendada a matemáticos e físicos.

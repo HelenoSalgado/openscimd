@@ -11,6 +11,9 @@
         ".venv": true,
         "legacy_scripts": true,
         "**/__pycache__": true,
+        ".pytest_cache": true,
+        ".ruff_cache": true,
+        ".mypy_cache": true,
         ".agents": false,
         ".github": false
     },
