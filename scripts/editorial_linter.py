@@ -93,6 +93,15 @@ _BIBLIOGRAPHY_HEADING_RE = re.compile(
     re.IGNORECASE,
 )
 _IGNORE_DIRECTIVE_RE = re.compile(r"<!--\s*openscimd-ignore\s*:\s*([A-Za-z0-9_,\s-]+?)\s*-->", re.IGNORECASE)
+_STRICT_BOLD_STAR_RE = re.compile(r"(?<!\\)(?<!\*)\*\*(?!\*)(?!\s)[^*]+(?<!\s)(?<!\\)\*\*(?!\*)")
+_STRICT_BOLD_UNDER_RE = re.compile(r"(?<![A-Za-zÀ-ÿ0-9_\\])__(?!_)(?!\s)[^_]+(?<!\s)(?<!\\)__(?![A-Za-zÀ-ÿ0-9_])")
+_BQ_LEADING_NUM_RE = re.compile(r"^\d+\.\s+")
+_WHOLE_ITALIC_STAR_RE = re.compile(
+    r'^[“«"]?(?:\*{3}(?!\*)(?!\s)[^*]+(?<!\s)(?<!\\)\*{3}(?!\*)|\*(?!\*)(?!\s)[^*]+(?<!\s)(?<!\\)\*(?!\*))[.,;:!?»”"]?$'
+)
+_WHOLE_ITALIC_UNDER_RE = re.compile(
+    r'^[“«"]?(?:_{3}(?!_)(?!\s)[^_]+(?<!\s)(?<!\\)_{3}(?!_)|_(?!_)(?!\s)[^_]+(?<!\s)(?<!\\)_(?!_))[.,;:!?»”"]?$'
+)
 
 
 @dataclass(frozen=True)
@@ -987,6 +996,115 @@ def _extract_ignored_rules_by_line(raw_lines: list[str]) -> dict[int, set[str]]:
     return ignored
 
 
+def _mask_strict_bold_spans(text: str) -> str:
+    """Mascara trechos estritamente em negrito sem ocultar os itálicos externos ou internos."""
+    masked = _STRICT_BOLD_STAR_RE.sub(lambda m: "a" * len(m.group(0)), text)
+    return _STRICT_BOLD_UNDER_RE.sub(lambda m: "a" * len(m.group(0)), masked)
+
+
+def _placeholder_inline_non_prose(text: str) -> str:
+    """Substitui spans inline de código, matemática e URLs de links por placeholders alfabéticos."""
+    masked = re.sub(r"`+[^`\n]+`+", lambda m: "a" * len(m.group(0)), text)
+    masked = re.sub(r"(?<!\$)\$(?!\$)((?:\\.|[^\$\\\n])+)\$(?!\$)", lambda m: "a" * len(m.group(0)), masked)
+    return re.sub(
+        r"(!?\[[^\]]*\]\()([^)]+)(\))",
+        lambda m: f"{m.group(1)}{'a' * len(m.group(2))}{m.group(3)}",
+        masked,
+    )
+
+
+def _strip_bq_edges(text: str) -> str:
+    """Remove comentários, âncoras de notas e numeração inicial para avaliar itálico envolvente."""
+    cleaned = re.sub(r"<!--[\s\S]*?-->", "", text)
+    cleaned = re.sub(r"\[\^[^\]]+\]", "", cleaned).strip()
+    return _BQ_LEADING_NUM_RE.sub("", cleaned, count=1).strip()
+
+
+def _is_whole_italic_span(masked_content: str, raw_content: str) -> bool:
+    """Retorna True se todo o conteúdo do blockquote estiver envolvido por um único itálico externo."""
+    if not masked_content.strip():
+        return False
+    masked_norm = _mask_strict_bold_spans(_strip_bq_edges(masked_content))
+    raw_norm = _mask_strict_bold_spans(_strip_bq_edges(_placeholder_inline_non_prose(raw_content)))
+    return (bool(_WHOLE_ITALIC_STAR_RE.fullmatch(masked_norm)) and bool(_WHOLE_ITALIC_STAR_RE.fullmatch(raw_norm))) or (
+        bool(_WHOLE_ITALIC_UNDER_RE.fullmatch(masked_norm)) and bool(_WHOLE_ITALIC_UNDER_RE.fullmatch(raw_norm))
+    )
+
+
+def _emit_blockquote_italic_issues(
+    group: list[tuple[int, str, str]],
+    issues: list[EditorialIssue],
+) -> None:
+    """Emite erros ED018 para um grupo consecutivo de linhas de blockquote."""
+    if not group:
+        return
+    if len(group) >= 2:
+        joined_masked = "\n".join(m_rest for _, m_rest, _ in group)
+        joined_raw = "\n".join(r_rest for _, _, r_rest in group)
+        if _is_whole_italic_span(joined_masked, joined_raw):
+            first_line_no, _, first_raw_rest = group[0]
+            issues.append(
+                EditorialIssue(
+                    code="ED018",
+                    severity="error",
+                    line=first_line_no,
+                    message=(
+                        "Citação em bloco envolvida inteiramente em itálico é redundante "
+                        "(o bloco já renderiza em itálico); remova o itálico externo e reserve '*...*' apenas para termos pontuais."
+                    ),
+                    excerpt=first_raw_rest.strip()[:80],
+                )
+            )
+            return
+
+    for line_no, m_rest, r_rest in group:
+        if _is_whole_italic_span(m_rest, r_rest):
+            issues.append(
+                EditorialIssue(
+                    code="ED018",
+                    severity="error",
+                    line=line_no,
+                    message=(
+                        "Citação em bloco envolvida inteiramente em itálico é redundante "
+                        "(o bloco já renderiza em itálico); remova o itálico externo e reserve '*...*' apenas para termos pontuais."
+                    ),
+                    excerpt=r_rest.strip()[:80],
+                )
+            )
+
+
+def _check_blockquote_italics(masked_lines: list[str], raw_lines: list[str]) -> list[EditorialIssue]:
+    """Detecta citações em bloco cujo parágrafo ou verso inteiro esteja envolvido em itálico."""
+    issues: list[EditorialIssue] = []
+    current_group: list[tuple[int, str, str]] = []
+    current_depth = 0
+
+    for idx, masked_line in enumerate(masked_lines):
+        raw_line = raw_lines[idx] if idx < len(raw_lines) else masked_line
+        masked_bq = _BQ_PREFIX_RE.match(masked_line)
+        cur_bq_prefix, cur_masked_rest = masked_bq.groups() if masked_bq is not None else ("", masked_line)
+        depth = cur_bq_prefix.count(">")
+
+        if depth == 0 or not cur_masked_rest.strip():
+            _emit_blockquote_italic_issues(current_group, issues)
+            current_group = []
+            current_depth = 0
+            continue
+
+        raw_bq = _BQ_PREFIX_RE.match(raw_line)
+        cur_raw_rest = raw_bq.group(2) if raw_bq is not None else raw_line
+
+        if depth != current_depth:
+            _emit_blockquote_italic_issues(current_group, issues)
+            current_group = [(idx + 1, cur_masked_rest, cur_raw_rest)]
+            current_depth = depth
+        else:
+            current_group.append((idx + 1, cur_masked_rest, cur_raw_rest))
+
+    _emit_blockquote_italic_issues(current_group, issues)
+    return issues
+
+
 def lint_markdown_text(
     raw_text: str,
     file_path: str | Path = Path("<memory>"),
@@ -1006,6 +1124,7 @@ def lint_markdown_text(
     issues.extend(_check_footnotes(masked_with_fn_lines, raw_lines=raw_lines))
     issues.extend(_check_typography_and_ocr(masked_prose_lines, masked_prose))
     issues.extend(_check_list_spacing(raw_lines))
+    issues.extend(_check_blockquote_italics(masked_prose_lines, raw_lines))
 
     if ignored_by_line:
         issues = [

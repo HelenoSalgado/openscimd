@@ -28,7 +28,7 @@ keywords:
   - "piedade"
 ---
  
-> *Por algum desígnio do destino, certos homens influentes levaram ao tribunal o nosso companheiro Sócrates, imputando-lhe a acusação mais ímpia e de todas a que menos lhe cabia.*[^nt1]
+> Por algum desígnio do destino, certos homens influentes levaram ao tribunal o nosso companheiro Sócrates, imputando-lhe a acusação mais ímpia e de todas a que menos lhe cabia[^nt1].
 >
 > Platão, *Ep.* VII, 325 b–c
 
@@ -88,7 +88,7 @@ Em vez de uma defesa escrita formal[^10], que jamais chegou a compor por ter sid
 
 ## 6. «Infeliz a Terra que Precisa de Heróis»
 
-> *Bertolt Brecht, Vida de Galileu*
+> Bertolt Brecht, *Vida de Galileu*
 
 Após a sentença, proferida no intervalo entre 15 de abril e 5 de maio, Sócrates foi encarcerado. Conforme a narrativa platônica — prenhe de uma severidade «metafísica» contra seus magistrados, consistente com a integridade de seu ensino ético —, o filósofo vaticinou que, após a sua morte:
 

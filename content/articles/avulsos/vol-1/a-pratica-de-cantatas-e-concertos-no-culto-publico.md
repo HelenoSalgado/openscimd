@@ -104,25 +104,25 @@ A fim de que a verdade brilhe com inconfundível clareza, é imperioso dissipar 
 
 ### Objeção 1
 
-> *Diz-se que a música instrumental e os corais especiais embelezam o culto e atraem os não-crentes, sendo uma ferramenta poderosa de evangelismo e relevância cultural.*
+> Diz-se que a música instrumental e os corais especiais embelezam o culto e atraem os não-crentes, sendo uma ferramenta poderosa de evangelismo e relevância cultural.
 
 **Resposta**: O fim do culto não é a atração dos homens, mas a adoração a Deus. Transformar o culto em instrumento de atração cultural altera sua finalidade, deslocando o foco da glória de Deus para a experiência do homem. A beleza do culto reformado consiste na “beleza da santidade” (Sl 29.2) e na simplicidade própria do culto instituído por Deus, e não na incorporação de recursos estéticos destinados a ampliar sua atratividade. A tradição reformada sempre sustentou que a vocação eficaz dos eleitos não é produzida por recursos estéticos ou estratégias de persuasão cultural, mas pela ação soberana de Deus mediante os meios ordinários da graça, especialmente a fiel pregação da Palavra.
 
 ### Objeção 2
 
-> *Argumenta-se que Davi utilizou instrumentos e corais no Antigo Testamento, e sendo ele um homem segundo o coração de Deus, não podemos estar errados ao imitá-lo.*
+> Argumenta-se que Davi utilizou instrumentos e corais no Antigo Testamento, e sendo ele um homem segundo o coração de Deus, não podemos estar errados ao imitá-lo.
 
 **Resposta**: Devemos distinguir entre o que era moral e perpétuo na piedade de Davi e o que era cerimonial e típico em sua função oficial. O uso de instrumentos no Templo não foi invenção de Davi, mas mandamento de Deus para aquele período específico da História da Redenção, intimamente ligado aos sacrifícios de sangue (2Cr 29.25). Querer imitar a liturgia do Templo sem ter o Templo, o sacerdócio levítico e os sacrifícios é fazer uma exegese inconsistente. Cristo cumpriu a lei cerimonial; voltar às sombras é negar a suficiência da realidade que é Cristo.
 
 ### Objeção 3
 
-> *Afirma-se que a Bíblia não proíbe explicitamente as cantatas ou o uso de instrumentos na Nova Aliança, e que temos liberdade cristã para adorar dessa forma.*
+> Afirma-se que a Bíblia não proíbe explicitamente as cantatas ou o uso de instrumentos na Nova Aliança, e que temos liberdade cristã para adorar dessa forma.
 
 **Resposta**: Este argumento baseia-se no Princípio Normativo (tudo o que não é proibido, é permitido), que é luterano e anglicano, mas não Reformado. A fé Reformada firma-se no Princípio Regulador do Culto: tudo o que Deus não ordenou expressamente, Ele proibiu. Deus não deu à Sua Igreja carta branca para inventar formas de adoração. O silêncio das Escrituras sobre cantatas e instrumentos no Novo Testamento não é uma permissão, mas uma restrição divina. A verdadeira liberdade cristã está em servir a Deus como Ele ordenou, libertos das tradições e invenções de homens.
 
 ### Objeção 4
 
-> *Alega-se que as cantatas e o uso de instrumentos não constituem novos “elementos” de culto, mas são apenas “circunstâncias” (como bancos, horários ou iluminação), amparadas pela Confissão de Fé de Westminster (Capítulo I, Seção VI) como coisas “comuns às ações e sociedades humanas”, e, portanto, podem ser ordenadas pela luz da natureza e prudência cristã.*
+> Alega-se que as cantatas e o uso de instrumentos não constituem novos “elementos” de culto, mas são apenas “circunstâncias” (como bancos, horários ou iluminação), amparadas pela Confissão de Fé de Westminster (Capítulo I, Seção VI) como coisas “comuns às ações e sociedades humanas”, e, portanto, podem ser ordenadas pela luz da natureza e prudência cristã.
 
 **Resposta**: Esta é uma grave confusão de categorias teológicas. Na teologia reformada, *circunstância* é aquilo que é necessário para que a ação sagrada ocorra, mas que não altera a substância moral da adoração (ex: o horário do culto, o local físico, a iluminação do ambiente etc.). *Elemento* é a própria ação de adoração ordenada por Deus.
 
@@ -132,7 +132,7 @@ Da mesma forma, a cantata altera a natureza da ação: o mandamento é o canto c
 
 ### Objeção 5
 
-> *Acusam-se os defensores da simplicidade do culto de serem “legalistas” e “fariseus”, que se apegam a regras mortas em vez de à liberdade do Espírito.*
+> Acusam-se os defensores da simplicidade do culto de serem “legalistas” e “fariseus”, que se apegam a regras mortas em vez de à liberdade do Espírito.
 
 **Resposta**: Esta acusação inverte a realidade dos fatos. O legalismo consiste em impor leis humanas onde Deus deixou o homem livre, ou em exigir o que Deus não ordenou. Quem é, portanto, o verdadeiro legalista? É aquele que se contenta humildemente com o que Deus prescreveu em Sua Palavra, ou aquele que inventa novas festas, dramas, cantatas e liturgias complexas e as impõe à consciência da igreja como se fossem necessárias para o “avivamento”? A verdadeira liberdade de consciência cristã consiste em não ser escravo dos caprichos e da criatividade humana. O Princípio Regulador não é uma jaula, mas a carta de alforria da Igreja contra a tirania da inovação pastoral.
 
@@ -140,7 +140,7 @@ Obedecer estritamente a Deus é a única liberdade verdadeira; submeter-se a inv
 
 ### Objeção 6
 
-> *Afirma-se que a Denominação ou os Concílios Superiores não proíbem tais práticas e, em muitos casos, as incentivam; logo, se a autoridade eclesiástica permite, o crente está seguro em participar.*
+> Afirma-se que a Denominação ou os Concílios Superiores não proíbem tais práticas e, em muitos casos, as incentivam; logo, se a autoridade eclesiástica permite, o crente está seguro em participar.
 
 **Resposta**: Este argumento denuncia um sutil, porém perigoso, romanismo no coração do protestantismo moderno. Acreditar que a autoridade da Igreja valida a adoração, independentemente da prescrição bíblica, é atribuir aos concílios uma infalibilidade *ex cathedra* que pertence somente a Deus. A fé reformada confessa que “todos os sínodos e concílios… podem errar, e muitos têm errado” (CFW, Capítulo XXXI, Seção 3). A autoridade da Igreja é ministerial (de serviço), não legislativa; ela deve declarar o que a Bíblia diz, não criar leis novas. Se um concílio permite o que a Bíblia não ordena, seguir o concílio é colocar o homem acima de Deus. A consciência do crente está cativa unicamente à Palavra, e não às atas de reuniões eclesiásticas que contradizem o padrão apostólico.
 

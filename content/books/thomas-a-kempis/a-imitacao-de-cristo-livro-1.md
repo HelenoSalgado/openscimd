@@ -153,8 +153,8 @@ Enquanto vivemos no mundo, não podemos estar sem tribulação e prova. Por isso
 
 5 - O princípio de todas as tentações ao mal é a instabilidade de temperamento e a falta de confiança em Deus; pois assim como um navio sem leme é agitado pelas ondas, assim é o homem descuidado e infirmo de propósito, tentado ora deste lado, ora daquele. Como o fogo prova o ferro, assim prova a tentação o homem justo. Muitas vezes não sabemos qual a força que temos; mas a tentação nos revela o que somos. Não obstante, devemos vigiar, especialmente no início da tentação; pois então o inimigo é mais facilmente dominado, quando não se lhe permite entrar na mente, mas é encontrado do lado de fora da porta logo que bateu. Por isso diz alguém:
 
-> *Corta os princípios; uma vez poderias ter curado,*  
-> *Mas agora passou tua habilidade, demasiado tempo já se demorou.*
+> Corta os princípios; uma vez poderias ter curado,  
+> Mas agora passou tua habilidade, demasiado tempo já se demorou.
 
 Pois primeiro vem à mente a simples sugestão, depois a forte imaginação, depois o prazer, o afeto mau, o consentimento. E assim, pouco a pouco, o inimigo entra por completo, porque não foi resistido no princípio. E quanto mais o homem demora a sua resistência, tanto mais debilitado fica, e tanto mais forte se torna o inimigo contra ele.
 

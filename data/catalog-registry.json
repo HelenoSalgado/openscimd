@@ -2,7 +2,7 @@
   "schema_version": 1,
   "sequences": {
     "art": 35,
-    "book": 27
+    "book": 28
   },
   "entries": {
     "art_001": {
@@ -30,9 +30,9 @@
       "canonical_author": "Murilo Dumps",
       "doi": "10.5281/zenodo.21762396",
       "first_body_sha256": "863f09b516902b8c4118031c179d5bc065e508ed472dbf992d2e6ec774b97344",
-      "last_body_sha256": "b57937e0714f1b7037254781d7af89eff0edf473b3d696958451f37053d776fc",
+      "last_body_sha256": "71fbe147bf3966a5245a69e7f174ce9d9f848cd9c0e9478f86573e22280b01a9",
       "created_at": 1785974400000,
-      "updated_at": 1795275989666,
+      "updated_at": 1795394986671,
       "retired_at": null
     },
     "art_003": {
@@ -77,9 +77,9 @@
       "canonical_author": "Rafael Ramis Barceló",
       "doi": "10.3989/hs.2018.005",
       "first_body_sha256": "ba8b31ba95623b3464f2d8c05d097c08746a7ce29574e33c07c87713ebd69a38",
-      "last_body_sha256": "125ac4346876b2ad3224f2d635ebcb6ff35201358a48453d7fb3c9d329d097ba",
+      "last_body_sha256": "8e28c4e5c35520ef31547825f340f61ed6699ca16d35fe3bd72d80e132be9ffc",
       "created_at": 1530316800000,
-      "updated_at": 1795275989666,
+      "updated_at": 1795394986671,
       "retired_at": null
     },
     "art_006": {
@@ -407,9 +407,9 @@
       "canonical_author": "Anna Kelessidou",
       "doi": "10.14746/pea.2011.1.10",
       "first_body_sha256": "d54e8746be8aecfb4609240ba7d94273f2b1709aba6eef8f304316cc2b60b549",
-      "last_body_sha256": "4c560df6f78f604d164940408d9f9dc8313f755095d6d7fd6e777f255c447fbe",
+      "last_body_sha256": "e6543688dc7e980bb4db8a47273b881f1ba0402c754666156a4f1a38e310a2e0",
       "created_at": 1293840000000,
-      "updated_at": 1795275989666,
+      "updated_at": 1795394986671,
       "retired_at": null
     },
     "art_028": {
@@ -797,9 +797,9 @@
       "canonical_author": "Thomas à Kempis",
       "doi": null,
       "first_body_sha256": "f78438bd95fd7fb27cfff013d2456cac0b5c4ef9ec836f644faa36546f2ffb4b",
-      "last_body_sha256": "f07c4548e0084f24bfeceefaf1e599871d4c43489dcef342e4b8d029870f7da1",
+      "last_body_sha256": "2156ddd631f27a09c287f31d2975e6f73ca324e41a0e5ec2b0cf141c3a533c09",
       "created_at": 1794153689625,
-      "updated_at": 1795202052620,
+      "updated_at": 1795394988935,
       "retired_at": null
     },
     "book_019": {
@@ -932,9 +932,24 @@
       "canonical_author": "Albert Einstein",
       "doi": null,
       "first_body_sha256": "d775cce1b01d61d0de67193de7ff76e80049ed304cc2cc2fe7c1cfa67ddc983d",
-      "last_body_sha256": "68ce477cc7b739bc2d3cb0c724999825c731b8467c72e6596880f36603c2caca",
+      "last_body_sha256": "86648645ac3ca5e1d6d579d919acece5ce5cb9ffae16d2e94db3d94fab421c93",
       "created_at": 1795311692227,
-      "updated_at": 1795325956013,
+      "updated_at": 1795394988935,
+      "retired_at": null
+    },
+    "book_028": {
+      "id": "book_028",
+      "kind": "book",
+      "status": "active",
+      "current_rel_path": "antoine-goudin/filosofia-tomista.md",
+      "past_rel_paths": [],
+      "canonical_title": "Filosofia Tomista: Dissertações Preliminares e Disputação Proemial",
+      "canonical_author": "Antoine Goudin",
+      "doi": null,
+      "first_body_sha256": "ce8b3fbd997fc8113b2e3c1bb52d2abd64b10dcb379cddb3c6f24d8c511ffff7",
+      "last_body_sha256": "ce8b3fbd997fc8113b2e3c1bb52d2abd64b10dcb379cddb3c6f24d8c511ffff7",
+      "created_at": 1795391223754,
+      "updated_at": 1795394988935,
       "retired_at": null
     }
   }

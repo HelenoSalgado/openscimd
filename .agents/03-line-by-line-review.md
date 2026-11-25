@@ -27,7 +27,7 @@ Nunca tente revisar um documento longo de uma só vez.
      - Integridade integral (zero frases omitidas, truncadas ou resumidas);
      - Remoção de ruídos de OCR (`0` por `o`, hifenização partida, cabeçalhos/rodapés de página vazados, números de página soltos);
      - Parágrafos contínuos (*unwrapped*) sem quebras duras no meio de frases;
-     - Regras de `.agents/01-editorial-spec.md`: cabeçalhos em Title Case sem negrito, aspas `“”`/`«»`, meia-risca `–` em intervalos numéricos, âncoras ABNT `palavra[^1].`, itálico em termos estrangeiros;
+     - Regras de `.agents/01-editorial-spec.md`: cabeçalhos em Title Case sem negrito, aspas `“”`/`«»`, meia-risca `–` em intervalos numéricos, âncoras ABNT `palavra[^1].`, itálico em termos estrangeiros, sem itálico envolvendo citações em bloco inteiras (ED018);
      - Notas de rodapé daquele bloco conferidas palavra por palavra contra a fonte (inclusive notas que cruzam virada de página no PDF).
 3. **Atualize o manifesto `<obra>.audit.md` a cada bloco concluído**:
    - Marque `[x]` no bloco correspondente;

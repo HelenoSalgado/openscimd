@@ -175,6 +175,10 @@ blockquote p {{
     margin-bottom: 0;
 }}
 
+blockquote em, blockquote i {{
+    font-style: normal;
+}}
+
 /* Código em linha */
 code {{
     font-family: 'JetBrains Mono', monospace;

@@ -333,6 +333,11 @@ blockquote p:last-child {
     margin-bottom: 0;
 }
 
+blockquote em,
+blockquote i {
+    font-style: normal;
+}
+
 /* --------------------------------------------------------------------------
    Imagens, Ilustrações e Figuras
    -------------------------------------------------------------------------- */

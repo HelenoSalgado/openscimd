@@ -78,13 +78,13 @@ A solução que muitos autores reformados deram às questões políticas tem sid
 
 Comecemos por dizer que a política não foi uma disciplina que interessasse especialmente a Pierre de la Ramée, sobretudo antes da sua conversão. Encontramos poucas referências à política durante a sua juventude. Todas elas mostram uma certa concordância entre Platão e Aristóteles, mantendo sempre a superioridade do primeiro sobre o segundo:
 
-> *In liberali et ingenua iuuentutis educatione omnes magni legumlatores, omnes magni philosophi reipublicae fundamenta collocarunt. In his fundamentis diuina Platonis politia consumitur, Aristotelis politica finem illum tantummodo spectant et intuentur, gymnasticam corporis et philosophiam animi informandi gratias coniunctas instituerunt.*[^22]
+> In liberali et ingenua iuuentutis educatione omnes magni legumlatores, omnes magni philosophi reipublicae fundamenta collocarunt. In his fundamentis diuina Platonis politia consumitur, Aristotelis politica finem illum tantummodo spectant et intuentur, gymnasticam corporis et philosophiam animi informandi gratias coniunctas instituerunt[^22].
 
 E na Dialética de 1553 mencionou a divisão entre ética, política e economia, de tradição aristotélica[^23]. Em *Ciceronianus*, uma obra fundamental, destacou que o Arpinate havia sobressaído «*atque omnem ferè amplitudinem et varietatem philosophiae Logicam, Mathematicam, Physicam, Ethicam, Politicam complexae*»[^24].
 
 Nas últimas obras de Ramus, a situação mudou. Lemos em *Scholae in liberales artes* que: «*Scholas igitur logicas omnes perlustremus, quae numero quatuor insignes ostendentur, divina, mathematica, physica, politica*»[^25]. Ao mesmo tempo em que defendia a matemática como saber matriz, reivindicava um lugar para a política:
 
-> *Quamobrem si tot talesque mathematici fato aliquo ab inferis in hanc lucem redivivis corporibus excitati prae foribus tuae basilicae (Catharina Medicea) adstarent, postularentque ut in auditorio regio perceptis studiis Grammaticae, Rhetoricae, Logicae proximus ante Physicam et Politicam mathematis licus esset et honos, neque juventus, nisi mathematis erudita ad Physicam et Politicam admitteretur, moveret, opinor, praestantium personarum authoritas, et postulantium dignitas, rem per se justam atque; optabilem facilius impetraret.*[^26]
+> Quamobrem si tot talesque mathematici fato aliquo ab inferis in hanc lucem redivivis corporibus excitati prae foribus tuae basilicae (Catharina Medicea) adstarent, postularentque ut in auditorio regio perceptis studiis Grammaticae, Rhetoricae, Logicae proximus ante Physicam et Politicam mathematis licus esset et honos, neque juventus, nisi mathematis erudita ad Physicam et Politicam admitteretur, moveret, opinor, praestantium personarum authoritas, et postulantium dignitas, rem per se justam atque; optabilem facilius impetraret[^26].
 
 O último Ramus, como dissemos, estava muito interessado na matematização do saber[^27]. Assim como defendeu a matematização do direito e da teologia[^28], fez o mesmo com a política. Contudo, devemos distinguir, antes de prosseguir, entre o interesse teórico e o interesse prático pela política em Ramus.
 
@@ -98,7 +98,7 @@ A morte privou Ramus desta nova dimensão sobre a qual começava a trabalhar nos
 
 Como bem indicou Sharratt[^31], não é que Ramus aplaudisse a política aristotélica, mas sim que partiu metodologicamente dela, para ir comparando-a dialeticamente com o pensamento platônico (a quem o Estagirita tinha copiado em tantos temas), de modo que com isso foi afinando cada vez mais os conceitos fundamentais para fundamentar a disciplina. Não poupou críticas ao tratado de Aristóteles (pois o considerou inconsistente, incoerente e mal organizado), embora considerasse que nele havia coisas úteis e que resultava numa ferramenta válida para trabalhar. No prefácio pode-se ler:
 
-> *Quod cum ita sint, equidem non vereor, ne tibi interpretatio librorum Aristotelis, politicorum per Petrum Ramum Professorem Eloquentiae in Academia Parisina quondam regium exarata, et post mortem inter locubrationes eiusdem reperta, mihique; per fautorem quendam singularem communicata, displicitura sit: quod vir ille linguae non minus Graecae quam Latinae peritissimus esse per viros bonos omnes iudicatus sit.*[^32]
+> Quod cum ita sint, equidem non vereor, ne tibi interpretatio librorum Aristotelis, politicorum per Petrum Ramum Professorem Eloquentiae in Academia Parisina quondam regium exarata, et post mortem inter locubrationes eiusdem reperta, mihique; per fautorem quendam singularem communicata, displicitura sit: quod vir ille linguae non minus Graecae quam Latinae peritissimus esse per viros bonos omnes iudicatus sit[^32].
 
 Esta obra não só proporcionava o texto bilíngue, mas também uma introdução a cada livro e uns utilíssimos índices analíticos em grego e em latim, que foram uma base muito importante para o esmiuçamento terminológico que coadjuvou a um estudo mais «científico» da política, como o que fez Jean Bodin, um autor influenciado por Ramus.
 
@@ -112,7 +112,7 @@ Freigius doutorou-se em ambos os direitos em Basileia, cidade na qual conheceu R
 
 São especialmente relevantes para o tema que tratamos os comentários acerca da ciência política, a fim de examinar se era própria do orador ou não. Na sua ideia de exaltar a dialética e de considerar que a retórica era mero ornato, estudou o alcance da ciência política e da oratória, indicando que podiam ir juntas ou separadas no rétor, como podia extrair-se da opinião dos clássicos:
 
-> *Atque ut tota Antonii oratio facilius intelligatur, sex sunt contradictionis capita contra Crassum, primum, (quòd scientia politica non sit oratoris propria) illustratur duobus exemplis repugnantibus: Scaevola et Scaurus habent scientiam politicam, nec tamen oratores sunt: ergo scientia politica non est oratoris propria […] Exempla item alia sunt ad distinguendam eloquentiam ab aliis artibus, que quidem aptissimè et verissimè conueniunt: artes enim etsi usu persaepe coniunguntur, praeceptis tamen suis et facultatibus distinguendae sunt. Itaque non si Pericles optimus senator et orator fuit, idcircò politica et rhetorica una et eadem ars est: aut politica rhetoricae pars existimanda est: idemque dicere libebit de caeteris artibus, quae in uno et eodem homine cernuntur.*[^36]
+> Atque ut tota Antonii oratio facilius intelligatur, sex sunt contradictionis capita contra Crassum, primum, (quòd scientia politica non sit oratoris propria) illustratur duobus exemplis repugnantibus: Scaevola et Scaurus habent scientiam politicam, nec tamen oratores sunt: ergo scientia politica non est oratoris propria […] Exempla item alia sunt ad distinguendam eloquentiam ab aliis artibus, que quidem aptissimè et verissimè conueniunt: artes enim etsi usu persaepe coniunguntur, praeceptis tamen suis et facultatibus distinguendae sunt. Itaque non si Pericles optimus senator et orator fuit, idcircò politica et rhetorica una et eadem ars est: aut politica rhetoricae pars existimanda est: idemque dicere libebit de caeteris artibus, quae in uno et eodem homine cernuntur[^36].
 
 Ou seja, que a política e a retórica eram a mesma disciplina e, portanto, não tinha autonomia. Com Freigius, a divisão entre artes e filosofia, e entre saberes superiores e inferiores ficava subsumida num programa duplo (dividido, usando a terminologia aristotélica, entre os saberes acroamáticos e os exotéricos ou públicos). Segundo Freigius, não existia uma hierarquia de saberes: todos tinham uma função numa enciclopédia do conhecimento e desaparecia a distinção entre disciplinas principais e subordinadas.
 
@@ -130,7 +130,7 @@ Não há grandes ideias renovadoras nestas obras, visto que Freigius era, na rea
 
 Na sua análise das *Instituições* de Justiniano, Freigius sublinhou a diversidade de fins do direito e, sobretudo, o vínculo que unia o saber jurídico à ética, à política, à economia e a outras disciplinas, embora todas elas gozassem de autonomia:
 
-> *Itaque ut aut ad alia munera sibi magis convenientia se transferant, aut si non desperandum sibi duxerint, P. Rami artes logicas, Aristotelis ethica et politica (quae sine omni molestia brevi tempori, si idoneum monstratorem nacti fuerint, intelligere poterunt) cognoscere ne dedignentur, hortor.*[^42]
+> Itaque ut aut ad alia munera sibi magis convenientia se transferant, aut si non desperandum sibi duxerint, P. Rami artes logicas, Aristotelis ethica et politica (quae sine omni molestia brevi tempori, si idoneum monstratorem nacti fuerint, intelligere poterunt) cognoscere ne dedignentur, hortor[^42].
 
 Desta estrutura passou a uma elaboração mais complexa descrita no seu manual de «filosofia prática»[^43], na qual fez uma síntese de Cícero e de Aristóteles, numa recapitulação de todo o pensamento do seu mestre. No final da vida de Freigius resultava patente que o método ramista, apesar de incluir muitas ideias sugestivas, só servia para ordenar um material já dado (geografia, história, teologia bíblica…), embora não fosse tão útil para criar novas categorias noutras disciplinas (direito, medicina, economia, política…).
 
@@ -152,15 +152,15 @@ Ames foi um teólogo que exerceu como guia espiritual de muitos puritanos, espec
 
 Perkins e Ames enfatizaram, como havia feito Ramus, a teologia prática. O importante, antes de tudo, era a ética e o saber viver e governar-se. Ambos os autores tomaram como tema principal do seu pensamento o governo do indivíduo, com importantes consequências políticas, que Laura Adrián estudou recentemente[^52]. No entanto, numa certa concessão às ideias de Calvino, Ames tentou desenvolver a teologia prática de Ramus até ao ponto de lhe conceder um papel mais importante que ao direito, à política ou à economia, as quais teriam que estar em consonância com ela. Desta forma, em vez de facilitar por completo a autonomia da política, subordinou-a a uma atividade de vigilância e introspecção e a uma moral puritana, tal e como pode ver-se nos seguintes fragmentos:
 
-> 114. *Oeconomicae ergò et Politicae utilitas et necessitas ad Iurisprudentiam, licet aliqua sit, praecipua tamen non est, sed Theologiae. Haec enim generales juris regulas primaque principia et fundamenta omnia distinctissimè et perfectissimè suppeditat, illae non nisi quaedam eorum, usibus suis accomodata, eò secum devehunt.*
+> 114. Oeconomicae ergò et Politicae utilitas et necessitas ad Iurisprudentiam, licet aliqua sit, praecipua tamen non est, sed Theologiae. Haec enim generales juris regulas primaque principia et fundamenta omnia distinctissimè et perfectissimè suppeditat, illae non nisi quaedam eorum, usibus suis accomodata, eò secum devehunt.
 >
-> 115. *Ethicae verò utilitas et necessitas ad Iurisprudentiam planè nulla, cum nihil proprium contineat praeter imperfectionem, reliquis omnibus ex Theologia mutuatis.*[^53]
+> 115. Ethicae verò utilitas et necessitas ad Iurisprudentiam planè nulla, cum nihil proprium contineat praeter imperfectionem, reliquis omnibus ex Theologia mutuatis[^53].
 
 O ramismo, assim pois, tomado a partir de uma perspectiva teológica e moral, foi uma corrente modesta entre os seus correligionários, embora muito destacada em determinados setores do puritanismo inglês, escocês e americano. Foi realmente muito influente na configuração de uma mentalidade ético-política que acabou configurando alguns dos caracteres básicos do calvinismo anglo-americano que foi gestando-se desde meados do século XVII. Contudo, deve recalcar-se mais uma vez o caráter minoritário e controvertido do ramismo, inclusive no seio do calvinismo.
 
 Tudo isso pode ser visto na dura crítica do ministro puritano inglês Robert Parker aos seus correligionários calvinistas, embora a sua obra tenha sido logo reivindicada tanto por presbiterianos como por congregacionalistas. O seu livro póstumo *De politeia ecclesiastica*[^54] tem profundas consequências eclesiológicas e políticas, e nele aparece Ramus (e o ramismo) como uma sorte de calvinismo dissidente de todas as demais correntes:
 
-> *Consitoria seniorium inquit, ex cerebro Calvini, Geneva nata sunt anno Domini 1541. Tam ex Laicis, quam ex ministris coagmentata monstrum, absurdum, infame, ingens, seditionem Gallicarum flabellum et fomentum, non solutum a Catholica Ecclesia ut prophana novitas, rejectum, damnatum, anathamizatum, sed etiam ab aliis Novatoribus et sectariis egregiè exagitatum, a Zanchio contra Calvinum, ab Erasto contra Bezam, a Petro Ramo contra utrumque…*[^55]
+> Consitoria seniorium inquit, ex cerebro Calvini, Geneva nata sunt anno Domini 1541. Tam ex Laicis, quam ex ministris coagmentata monstrum, absurdum, infame, ingens, seditionem Gallicarum flabellum et fomentum, non solutum a Catholica Ecclesia ut prophana novitas, rejectum, damnatum, anathamizatum, sed etiam ab aliis Novatoribus et sectariis egregiè exagitatum, a Zanchio contra Calvinum, ab Erasto contra Bezam, a Petro Ramo contra utrumque…[^55]
 
 O ramismo religioso (e político) teve, assim pois, a sua maior projeção entre os puritanos britânicos e dos Países Baixos que emigraram para a América, e que, segundo alguns autores, contribuíram para criar a mentalidade americana[^56]. Daí que haja uma linha de prolongamento do ramismo que ficou ligada, desde então, aos padrões de certo puritanismo americano, e que tenha contribuído a fixar alguns traços que alguns autores contemporâneos[^57] querem rastrear até hoje.
 
@@ -186,7 +186,7 @@ Na sua *Politica*[^64] — muito mais conhecida que o manual de direito romano �
 
 Há algumas pequenas variações nas edições seguintes da *Politica* de Althusius, na qual continuava a aplicar o método de Ramus, embora cada vez de uma forma mais aberta e pessoal. Althusius seguia fielmente as três leis, que serviam para delimitar as disciplinas, como pode ver-se na edição de 1614:
 
-> *…Quo modo illi est essentialis et homogenea et in aliis artibus heterogenea. Sic itaque rei ipsam sum expertus, quòd politicus ibi definat, ubi incipit jurisconsultus, sicut ubi definit ethicus, ibi incipit theologus et ubi physicus, ibi medicus. In praxi verò omnes artes conjunctas, nemo negat.*[^65]
+> …Quo modo illi est essentialis et homogenea et in aliis artibus heterogenea. Sic itaque rei ipsam sum expertus, quòd politicus ibi definat, ubi incipit jurisconsultus, sicut ubi definit ethicus, ibi incipit theologus et ubi physicus, ibi medicus. In praxi verò omnes artes conjunctas, nemo negat[^65].
 
 Sem dúvida, Althusius propugnava, como o último Ramus, uma tendência científica para tratar a política[^66]. Foi advogando cada vez mais pelo enciclopedismo, como consequência tanto do seu aprofundamento no ramismo, quanto das necessidades do ambiente intelectual do momento.
 
@@ -196,7 +196,7 @@ O estudo sistemático da política[^68] que Keckermann fez esteve caracterizado 
 
 Devemos acrescentar também nesta linha Philipp Heinrich Hoen, que foi professor de Leis em Herborn entre 1604 e 1608. Escreveu uma síntese do direito e da política[^69] segundo o método ramista, embora também aberto cada vez mais ao enciclopedismo. Nessa obra, Ramus, qualificado de «*Principe Philosopho*»[^70], era reivindicado como um pensador que podia ser posto à direita de Platão, Aristóteles e Cícero[^71]:
 
-> *Quia omnes artes, omnes scientiae et facultates, uti vocant, imperio Politicae subditae sunt. Sine Politicae consensu et voluntate filet Theologus, tacet Jurisconsultus, mutus est Medicus, sine ejus jussu et sanctione nulla est vel ex artibus ingenuis vel mechanicis, quae in publicum humanae vitae theatrum prodire audeat. Nam quid in scholis docentur Grammatica, Dialectica, Rhetorica, Physica, Ethica, et artes Mathematicae, quòd homines in pietate et religione instuuntur, quòd in legali Philosophia et medicina erudiuntur, quòd extra scholas etiam in pace opifices opificia exercent sua, eid omne suo sibi Politica jure vendicat (sic).*[^72]
+> Quia omnes artes, omnes scientiae et facultates, uti vocant, imperio Politicae subditae sunt. Sine Politicae consensu et voluntate filet Theologus, tacet Jurisconsultus, mutus est Medicus, sine ejus jussu et sanctione nulla est vel ex artibus ingenuis vel mechanicis, quae in publicum humanae vitae theatrum prodire audeat. Nam quid in scholis docentur Grammatica, Dialectica, Rhetorica, Physica, Ethica, et artes Mathematicae, quòd homines in pietate et religione instuuntur, quòd in legali Philosophia et medicina erudiuntur, quòd extra scholas etiam in pace opifices opificia exercent sua, eid omne suo sibi Politica jure vendicat (sic)[^72].
 
 Após este parágrafo, e como autores de referência, Hoen citou Pierre de Grégoire, Justo Lípsio (quem, ao longo de sua vida, foi católico, luterano e calvinista), Lambert Daneau e Bartholomäus Keckermann, uma amostra do seu enciclopedismo eclético, como o que defendia Clemens Timpler (1563/4-1624), que misturava Ramus com Aristóteles e Suárez, num projeto de ontologia geral[^73].
 
@@ -226,13 +226,13 @@ Acrescentemos a algum erudito ramista de última hora, como Heinrich Kipping (16
 
 O caso de Kipping, contudo, era uma exceção. A pujança do racionalismo e a progressiva decadência da política aristotélica conduziram o ramismo a uma situação de esquecimento, marginalização ou até de crítica. Para alguns era uma camada mais na história, que já tinha sedimentado e à qual se deviam sobrepor outras mais necessárias e úteis, enquanto para outros era um método inútil e ridículo. Assim como Leibniz[^89] ainda citava com certo afeto Ramus e o tinha por um pensador bem-intencionado, autores posteriores como Thomasius[^90] consideravam já que o ramismo era uma corrente estúpida e odiosa:
 
-> *88. Alii Aristotelem et philosophiam scholasticam directo oppugnarunt Laurentius Valla, Ludovicus Vives, Cornelius Agrippa, Petrus Ramus.*
+> 88. Alii Aristotelem et philosophiam scholasticam directo oppugnarunt Laurentius Valla, Ludovicus Vives, Cornelius Agrippa, Petrus Ramus.
 >
-> *89. Rami vero secta etsi philosophis fuit exosa, commendavit tamen se valde jurisconsultis, apud quos etiam hodiendum, etiam apud insicios in usu est.*
+> 89. Rami vero secta etsi philosophis fuit exosa, commendavit tamen se valde jurisconsultis, apud quos etiam hodiendum, etiam apud insicios in usu est.
 >
-> *90. Contra per Cartesii philosophiam maximum damnum passa est philosophia aristotelica, praeprimis apud protestantes, et pene ab illa ad incitas redacta.*
+> 90. Contra per Cartesii philosophiam maximum damnum passa est philosophia aristotelica, praeprimis apud protestantes, et pene ab illa ad incitas redacta.
 >
-> *91. Ut vero Ramus philosophiam rationalem, Cartesius, et hanc et naturalem emendare aggressi sunt, ita et autoritas philosophiae aristotelicae in doctina morali et politica, valde obscurata fuit per Hobbesium, Grotium, Prufendorffium.*[^91]
+> 91. Ut vero Ramus philosophiam rationalem, Cartesius, et hanc et naturalem emendare aggressi sunt, ita et autoritas philosophiae aristotelicae in doctina morali et politica, valde obscurata fuit per Hobbesium, Grotium, Prufendorffium[^91].
 
 Logo o ramismo foi visto como algo do passado, pois os esquemas hobbesianos e racionalistas, tal como fizeram com a filosofia, foram tomando conta de toda a teoria política. É verdade que alguns juristas, como Jakob Brunnemann (1674–1735), ao estabelecer uma sinopse do direito público do Sacro Império, continuaram a fazer referência a Aristóteles e a Ramus[^92], embora estes autores apenas tivessem peso na conformação da teoria política da primeira metade do século XVIII, transformada já cada vez mais numa teoria do Estado.
 

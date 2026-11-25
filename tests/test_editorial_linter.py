@@ -453,3 +453,50 @@ def test_lint_ignore_directive_inline_above_and_code_fence() -> None:
     assert len(ed005) == 2
     assert len(ed015c) == 1
     assert ed015c[0].excerpt == "texto texto"
+
+
+def test_lint_ed018_rejects_whole_blockquote_italics() -> None:
+    doc = _valid_doc(
+        "## Seção\n\n"
+        "> *Citação inteira.*\n\n"
+        "> _Citação inteira com underscore._\n\n"
+        "> ***Citação inteira negrito e itálico.***\n\n"
+        "> *Citação inteira com **negrito** interno.*[^1]\n\n"
+        "> 114. *Parágrafo latino numerado inteiro.*\n\n"
+        ">> *Citação aninhada inteira.*\n\n"
+        "> *Verso um,*  \n"
+        "> *Verso dois.*\n\n"
+        "> *Primeiro verso,  \n"
+        "> segundo verso.*\n\n"
+        "> *Texto com `a * b` dentro.*\n\n"
+        "<!-- openscimd-ignore: ED018 -->\n"
+        "> *Citação inteira explicitamente ignorada.*\n\n"
+        "---\n\n"
+        "### Notas do Autor\n\n"
+        "[^1]: Nota de rodapé."
+    )
+    report = lint_markdown_text(doc)
+    ed018 = [i for i in report.errors if i.code == "ED018"]
+    # 1 + 1 + 1 + 1 + 1 + 1 + 2 (versos linha-a-linha) + 1 (multi-linha) + 1 (código interno) = 10
+    assert len(ed018) == 10
+
+
+def test_lint_ed018_allows_semantic_inline_italics_bold_and_code_in_blockquotes() -> None:
+    doc = _valid_doc(
+        "## Seção\n\n"
+        "> No *Eutífron*, Sócrates cita o *Mênon*.\n\n"
+        "> *Sem* mistura, a árvore permanece clara.\n\n"
+        "> *Primeiro* e *segundo* termos distintos.\n\n"
+        "> — *Carta a São Gregório Taumaturgo*\n\n"
+        "> **Citação inteira em negrito é permitida.**\n\n"
+        "> - item acima;\n"
+        "> - *item* ou marcador:\n>\n"
+        "> * Item de lista dentro de citação\n\n"
+        "> `*código em itálico*`\n\n"
+        "> *Texto* `código`\n\n"
+        "```markdown\n"
+        "> *permitido dentro de código*\n"
+        "```"
+    )
+    report = lint_markdown_text(doc)
+    assert [i for i in report.all_issues if i.code == "ED018"] == []

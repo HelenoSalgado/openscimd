@@ -1,7 +1,7 @@
 {
   "repo_name": "OpenSciMD",
   "type": "books",
-  "last_updated": 1795325956330,
+  "last_updated": 1795394989787,
   "books": [
     {
       "id": "book_001",
@@ -81,6 +81,25 @@
       "license": "Domínio Público",
       "language": "pt-PT",
       "originalLanguage": "pt"
+    },
+    {
+      "id": "book_028",
+      "title": "Filosofia Tomista: Dissertações Preliminares e Disputação Proemial",
+      "author": "Antoine Goudin",
+      "summary": "Seções introdutórias do Tomo I (Lógica) da Philosophia Thomistica do dominicano Antoine Goudin (1639–1695), segundo a edição de Madri de 1781. Reúne a carta do autor ao leitor (1692), o Prefácio, a Advertência acerca da nova edição, as duas Dissertações Preliminares — sobre o louvor da Filosofia e sobre o louvor da doutrina de São Tomás — e a Disputação Proemial acerca da natureza, existência, divisão, causas e principais seitas da Filosofia.",
+      "remote_url": "https://raw.githubusercontent.com/HelenoSalgado/openscimd/main/content/books/antoine-goudin/filosofia-tomista.md",
+      "cover_url": "https://raw.githubusercontent.com/HelenoSalgado/openscimd/main/assets/covers/filosofia-tomista.webp",
+      "categories": [
+        "Filosofia",
+        "Teologia"
+      ],
+      "udc": "1:2",
+      "published_at": 1795391223754,
+      "estimated_reading_time_min": 109,
+      "license": "CC BY 4.0",
+      "language": "pt-BR",
+      "originalLanguage": "la",
+      "translator": "Natanael Rinan"
     },
     {
       "id": "book_003",

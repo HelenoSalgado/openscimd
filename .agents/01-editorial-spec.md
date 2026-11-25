@@ -114,11 +114,12 @@ categories:
   - Em sublistas aninhadas sob itens ordenados separados por linha em branco, alinhe a indentação à largura do marcador pai (`3` espaços para `1.`–`9.`, `4` espaços para `10.`–`99.`, `5` espaços para `100.`+) para preservar o aninhamento em CommonMark.
 - **Diálogos e *Disputatio***:
   - Diálogos: interlocutor em Title Case ou sigla canônica seguido de travessão espaçado (`Agostinho — `, `Razão — `, `A. — `, `R. — `).
-  - *Disputatio*: objeção em blockquote `> *Objeção...*` seguida de `**Resposta**:`.
+  - *Disputatio*: objeção em blockquote `> Objeção...` seguida de `**Resposta**:`.
 - **Citações**:
   - Curtas (em linha): permanecem no parágrafo com `“...”` ou `«...»`.
   - Longas (destacadas ou > 3 linhas): use bloco `> ` isolado por linha em branco antes e depois.
-  - Versos/dísticos poéticos intercalados: oração introdutória permanece no parágrafo anterior; versos vão em `> *...*` com dois espaços (`  `) ao final do verso para preservar a quebra poética.
+  - **Sem itálico envolvendo o bloco inteiro (`ED018`)**: nunca envolva uma citação em bloco (`> ...`) inteira em `*itálico*`, pois o estilo padrão do bloco já é itálico. Preserve `*itálico*` pontual dentro do bloco apenas para fins semânticos (títulos de obras, termos estrangeiros ou ênfase do autor citado — renderizados em fonte redonda por inversão tipográfica) e use `**negrito**` para ênfase forte.
+  - Versos/dísticos poéticos intercalados: oração introdutória permanece no parágrafo anterior; versos vão em `> ...` com dois espaços (`  `) ao final do verso para preservar a quebra poética.
 - **Línguas estrangeiras e termos técnicos**: destaque em `*itálico*` termos em latim, grego, hebraico ou estrangeirismos não dicionarizados e títulos de obras (*De Imitatione Christi*). Use `**negrito**` apenas para definições ou ênfases conceituais fortes no corpo do texto.
 - **Referências bíblicas (Opção B — Arábicos + Preservação da Forma)**:
   - **Preservar a forma do texto**: mantenha abreviado (`Jo 3.16`, `Hb 11.1`, `1Co 15.3–4`), por extenso (`João 3.16`, `Hebreus 11.1`, `1 Coríntios 15.3–4`, `Salmo 23.1`, `Salmos 119.105`) ou narrativo (`A Segunda Carta aos Coríntios 2.1`) conforme a prosa original.

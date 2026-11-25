@@ -446,3 +446,9 @@ def test_cli_build_epub_all_and_validate_kindle(tmp_path):
             generated_epub.unlink()
         if generated_epub.parent.exists() and not any(generated_epub.parent.iterdir()):
             generated_epub.parent.rmdir()
+
+
+def test_epub_css_inverts_italic_inside_blockquote() -> None:
+    css = Path("scripts/templates/epub.css").read_text(encoding="utf-8")
+    assert "blockquote em" in css
+    assert "font-style: normal;" in css
