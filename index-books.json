@@ -1,7 +1,7 @@
 {
   "repo_name": "OpenSciMD",
   "type": "books",
-  "last_updated": 1795394989787,
+  "last_updated": 1797891571651,
   "books": [
     {
       "id": "book_001",
@@ -157,6 +157,24 @@
       "license": "Domínio Público",
       "language": "pt-PT",
       "originalLanguage": "pt"
+    },
+    {
+      "id": "book_029",
+      "title": "Da Verdadeira Teologia",
+      "author": "Franciscus Junius",
+      "summary": "Tratado clássico de prolegômenos teológicos do teólogo reformado Franciscus Junius (1545–1602), originalmente publicado como De Vera Theologia (1594). Ao longo de dezoito capítulos estruturados em teses e demonstrações, a obra investiga a existência, a definição e as divisões da teologia — distinguindo a teologia falsa (vulgar e filosófica) da verdadeira, a teologia arquetípica (própria de Deus) da ectípica (comunicada às criaturas), e esta em teologia da união em Cristo, da visão nos céus e da revelação nesta vida (natural e sobrenatural). Examina por fim as quatro causas da nossa teologia (material, formal, eficiente e final), o modo como ela subsiste no sujeito humano e a sua finalidade última na edificação da Igreja e na glória de Deus.",
+      "remote_url": "https://raw.githubusercontent.com/HelenoSalgado/openscimd/main/content/books/franciscus-junius/da-verdadeira-teologia.md",
+      "cover_url": "https://raw.githubusercontent.com/HelenoSalgado/openscimd/main/assets/covers/da-verdadeira-teologia.webp",
+      "categories": [
+        "Teologia"
+      ],
+      "udc": "2",
+      "published_at": 1797891094715,
+      "estimated_reading_time_min": 204,
+      "license": "CC BY 4.0",
+      "language": "pt-BR",
+      "originalLanguage": "la",
+      "translator": "Natanael Rinan"
     },
     {
       "id": "book_005",

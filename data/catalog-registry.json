@@ -2,7 +2,7 @@
   "schema_version": 1,
   "sequences": {
     "art": 37,
-    "book": 28
+    "book": 29
   },
   "entries": {
     "art_001": {
@@ -980,6 +980,21 @@
       "last_body_sha256": "ce8b3fbd997fc8113b2e3c1bb52d2abd64b10dcb379cddb3c6f24d8c511ffff7",
       "created_at": 1795391223754,
       "updated_at": 1795394988935,
+      "retired_at": null
+    },
+    "book_029": {
+      "id": "book_029",
+      "kind": "book",
+      "status": "active",
+      "current_rel_path": "franciscus-junius/da-verdadeira-teologia.md",
+      "past_rel_paths": [],
+      "canonical_title": "Da Verdadeira Teologia",
+      "canonical_author": "Franciscus Junius",
+      "doi": null,
+      "first_body_sha256": "94517eeed59510ecc4520632f1481b5bd8b0773862778e2c1cf9c1105998b749",
+      "last_body_sha256": "94517eeed59510ecc4520632f1481b5bd8b0773862778e2c1cf9c1105998b749",
+      "created_at": 1797891094715,
+      "updated_at": 1797891570785,
       "retired_at": null
     }
   }
