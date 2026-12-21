@@ -143,7 +143,8 @@ categories:
 ### 4.2. Namespaces Estritos de Notas
 - **`[^1]`, `[^2]`, ...**: estritamente para **Notas do Autor** (100% literais e fiéis de `1` a `N` ao original; nunca renumere nem suprima).
 - **`[^nt1]`, `[^nt2]`, ...**: estritamente para **Notas do Tradutor** (glosas filológicas, termos gregos/latinos). Como já são agrupadas sob `### Notas do Tradutor`, dispensa-se o prefixo redundante `**N. do T.**:`.
-- **`[^ne1]`, `[^ne2]`, ...**: estritamente para **Notas Editoriais** (paginação canônica, proveniência, mini-bio do tradutor primário).
+- **`[^ne1]`, `[^ne2]`, ...**: estritamente para **Notas Editoriais** (paginação canônica, proveniência bibliográfica, mini-bio do tradutor primário).
+- **Proibido referenciar arquivos ou origem local nas notas**: nenhuma nota destinada ao leitor final (`[^1]`, `[^ntN]`, `[^neN]`) deve mencionar caminhos de diretório, extensões de arquivo ou expressões de ambiente local (ex.: *“fornecida localmente”*, *“arquivo em `data/raw/`”*, `.docx`, `.rar`). Registre apenas dados bibliográficos/editoriais úteis ao leitor; detalhes internos de ingestão ficam exclusivamente no manifesto `.audit.md`.
 - A numeração dentro de cada namespace deve ser contínua a partir de 1 (`[^ne1]` antes de `[^ne2]`).
 
 ### 4.3. Rebaixamento de Âncoras e Paginação Crítica
