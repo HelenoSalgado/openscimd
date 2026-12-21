@@ -1,5 +1,6 @@
 """
-covers.py — Sistema de composição editorial de capas do OpenSciMD.
+books_covers.py — Sistema de composição editorial de capas para LIVROS e E-BOOKS do OpenSciMD.
+ATENÇÃO: Exclusivo para livros. Nunca utilize este script para artigos acadêmicos (ver design-system-capas-artigos.md).
 
 Estilo visual:
   - Ilustração de fundo artística ocupando 100% da área da capa (full bleed: 1696×2528 px).

@@ -607,19 +607,20 @@ def index() -> None:
 # ── 5. Capas & Mídia ───────────────────────────────────────────────────────────
 
 
+@app.command(name="books-covers", rich_help_panel=_PANEL_COVERS)
 @app.command(name="inject-text", rich_help_panel=_PANEL_COVERS)
 @app.command(name="compose-cover", rich_help_panel=_PANEL_COVERS)
 def inject_text(
-    image_path: str = typer.Argument(..., help="Caminho da arte de fundo 2:3 sem texto."),
+    image_path: str = typer.Argument(..., help="Caminho da arte de fundo 2:3 sem texto (exclusivo para livros/e-books)."),
     slug: str | None = typer.Option(
-        None, "--slug", "-s", help="Slug canônico da obra para localizar o YAML e nomear a capa."
+        None, "--slug", "-s", help="Slug canônico do livro para localizar o YAML e nomear a capa."
     ),
     custom_text: str | None = typer.Option(
         None, "--custom-text", "-t", help="Texto manual no formato 'Título|Autor|Data'."
     ),
 ) -> None:
-    """Compõe a tipografia editorial canônica sobre a arte de fundo e salva em assets/covers/<slug>.webp (WebP q100)."""
-    from scripts.covers import inject_cover_text
+    """Compõe a tipografia editorial canônica sobre a arte de fundo de livros e salva em assets/covers/<slug>.webp (WebP q100)."""
+    from scripts.books_covers import inject_cover_text
 
     dest_path = inject_cover_text(str(BASE_DIR), image_path, custom_text=custom_text, target_slug=slug)
     if dest_path is None:
