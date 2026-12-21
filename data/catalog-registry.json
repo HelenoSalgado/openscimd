@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "sequences": {
-    "art": 35,
+    "art": 37,
     "book": 28
   },
   "entries": {
@@ -530,6 +530,36 @@
       "last_body_sha256": "2c0414e480b1d3b36ea262027d42120bb1796ed03ee7c6575bca4551bf95ec54",
       "created_at": 1795132800000,
       "updated_at": 1795180517606,
+      "retired_at": null
+    },
+    "art_036": {
+      "id": "art_036",
+      "kind": "art",
+      "status": "active",
+      "current_rel_path": "avulsos/geral/problemas-do-milenio-a-hipotese-de-riemann.md",
+      "past_rel_paths": [],
+      "canonical_title": "Problemas do Milênio: A Hipótese de Riemann",
+      "canonical_author": "Enrico Bombieri",
+      "doi": null,
+      "first_body_sha256": "88ca674f08c721a02904b44561b2f5dc2bf93103aa30248ae2e244723a9105cd",
+      "last_body_sha256": "88ca674f08c721a02904b44561b2f5dc2bf93103aa30248ae2e244723a9105cd",
+      "created_at": 959126400000,
+      "updated_at": 1797887498556,
+      "retired_at": null
+    },
+    "art_037": {
+      "id": "art_037",
+      "kind": "art",
+      "status": "active",
+      "current_rel_path": "avulsos/geral/sobre-o-numero-de-numeros-primos-menores-do-que-uma-quantidade-dada.md",
+      "past_rel_paths": [],
+      "canonical_title": "Sobre o Número de Números Primos Menores do que uma Quantidade Dada",
+      "canonical_author": "Bernhard Riemann",
+      "doi": null,
+      "first_body_sha256": "72faa68a719c44a0eaa6220666971b8858a0511a7bc73f87764c83620601a66e",
+      "last_body_sha256": "72faa68a719c44a0eaa6220666971b8858a0511a7bc73f87764c83620601a66e",
+      "created_at": -3475785600000,
+      "updated_at": 1797887498556,
       "retired_at": null
     },
     "book_001": {

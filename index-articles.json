@@ -1,7 +1,7 @@
 {
   "repo_name": "OpenSciMD",
   "type": "articles",
-  "last_updated": 1795325955886,
+  "last_updated": 1797887501784,
   "articles": [
     {
       "id": "art_001",
@@ -18,6 +18,49 @@
       "udc": "004",
       "license": "CC BY-NC 4.0",
       "pages": "1-10",
+      "language": "pt-BR"
+    },
+    {
+      "id": "art_036",
+      "title": "Problemas do Milênio: A Hipótese de Riemann",
+      "authors": [
+        {
+          "name": "Enrico Bombieri",
+          "affiliation": "Institute for Advanced Study, Princeton, NJ 08540"
+        }
+      ],
+      "summary": "Exposição oficial de Enrico Bombieri para os Problemas do Milênio do Clay Mathematics Institute sobre a Hipótese de Riemann. Apresenta a definição da função zeta de Riemann ζ(s), sua equação funcional e prolongamento analítico, a função ξ(t) e o enunciado preciso da conjectura quanto aos zeros não triviais na reta crítica Re(s) = 1/2. Percorre o desenvolvimento histórico de Euler, Gauss, Legendre, Dirichlet e Tchebychev até a memória fundadora de Riemann de 1859, discute a generalização às funções L globais e formas de onda de Maass, examina as evidências numéricas, os teoremas de densidade e de proporção na reta crítica, a teoria análoga das variedades algébricas sobre corpos finitos culminando no teorema de Deligne, a fórmula explícita de Weil, os teoremas do índice algébrico de Severi e Hodge, as correlações de espaçamento de matrizes aleatórias e as questões estruturais em aberto.",
+      "remote_url": "https://raw.githubusercontent.com/HelenoSalgado/openscimd/main/content/articles/avulsos/geral/problemas-do-milenio-a-hipotese-de-riemann.md",
+      "cover_url": "https://raw.githubusercontent.com/HelenoSalgado/openscimd/main/assets/covers/problemas-do-milenio-a-hipotese-de-riemann.webp",
+      "categories": [
+        "Matemática"
+      ],
+      "published_at": 959126400000,
+      "estimated_reading_time_min": 20,
+      "udc": "51",
+      "license": "CC BY 4.0",
+      "pages": "1–11",
+      "language": "pt-BR"
+    },
+    {
+      "id": "art_037",
+      "title": "Sobre o Número de Números Primos Menores do que uma Quantidade Dada",
+      "authors": [
+        {
+          "name": "Bernhard Riemann"
+        }
+      ],
+      "summary": "Memória clássica de Bernhard Riemann apresentada à Academia de Berlim em novembro de 1859 sobre a distribuição dos números primos menores do que uma grandeza dada. Partindo da identidade do produto de Euler e definindo a função zeta ζ(s) da variável complexa s, Riemann estabelece seu prolongamento analítico para todo o plano complexo por meio de uma integral de contorno, demonstra a equação funcional simétrica envolvendo Π(s/2 − 1)π^(−s/2)ζ(s) mediante a identidade da função teta de Jacobi e introduz a função inteira par ξ(t) com s = 1/2 + ti. Estima o número de raízes de ξ(t) = 0 no retângulo crítico até a altura T, enuncia a célebre conjectura de que todas essas raízes são reais, expressa log ξ(t) em produto sobre as raízes e, por inversão de Fourier e integração por partes, deduz a fórmula explícita para a função de contagem ponderada f(x) e, por inversão de Möbius, para a função de contagem de primos F(x), analisando finalmente seus termos periódicos e a aproximação por Li(x).",
+      "remote_url": "https://raw.githubusercontent.com/HelenoSalgado/openscimd/main/content/articles/avulsos/geral/sobre-o-numero-de-numeros-primos-menores-do-que-uma-quantidade-dada.md",
+      "cover_url": "https://raw.githubusercontent.com/HelenoSalgado/openscimd/main/assets/covers/sobre-o-numero-de-numeros-primos-menores-do-que-uma-quantidade-dada.webp",
+      "categories": [
+        "Matemática"
+      ],
+      "published_at": -3475785600000,
+      "estimated_reading_time_min": 15,
+      "udc": "51",
+      "license": "CC BY 4.0",
+      "pages": "1–9",
       "language": "pt-BR"
     },
     {
