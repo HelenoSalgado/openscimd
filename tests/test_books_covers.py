@@ -9,21 +9,16 @@ Cobre:
   - inject_cover_text: composição completa — verifica que a imagem é gerada sem erros
 """
 
-import pytest
-from pathlib import Path
-from unittest.mock import patch, MagicMock
 from PIL import Image
 
 # Módulo a testar
 from scripts.books_covers import (
-    format_date,
-    extract_authors,
-    _wrap_to_width,
     _fit_font_to_zone,
+    _wrap_to_width,
+    extract_authors,
+    format_date,
     inject_cover_text,
-    find_markdown_metadata,
 )
-
 
 # ── format_date ────────────────────────────────────────────────────────────────
 
@@ -152,13 +147,12 @@ class TestWrapToWidth:
     def _make_draw(self):
         """Cria um ImageDraw mínimo para testes."""
         img = Image.new("RGBA", (1696, 2528), (0, 0, 0, 0))
-        from PIL import ImageDraw, ImageFont
+        from PIL import ImageDraw
         draw = ImageDraw.Draw(img)
         return draw
 
     def test_texto_curto_sem_quebra(self):
         from PIL import ImageFont
-        from scripts.books_covers import _wrap_to_width
         draw = self._make_draw()
         font = ImageFont.load_default()
         lines = _wrap_to_width(draw, "Curto", font, max_width=9999)
@@ -166,7 +160,6 @@ class TestWrapToWidth:
 
     def test_texto_vazio(self):
         from PIL import ImageFont
-        from scripts.books_covers import _wrap_to_width
         draw = self._make_draw()
         font = ImageFont.load_default()
         lines = _wrap_to_width(draw, "", font, max_width=9999)
@@ -174,7 +167,6 @@ class TestWrapToWidth:
 
     def test_texto_longo_quebrado(self):
         from PIL import ImageFont
-        from scripts.books_covers import _wrap_to_width
         draw = self._make_draw()
         font = ImageFont.load_default()
         # Largura propositalmente muito pequena para forçar quebra
@@ -196,7 +188,7 @@ class TestFitFontToZone:
         return ImageDraw.Draw(img)
 
     def test_titulo_curto_usa_fonte_grande(self):
-        from scripts.books_covers import _fit_font_to_zone, TITLE_FONT_MAX, TITLE_FONT_MIN
+        from scripts.books_covers import TITLE_FONT_MAX, TITLE_FONT_MIN
         draw = self._make_draw()
         font, lines, size = _fit_font_to_zone(
             draw, "CARTAS", "bold",
@@ -208,7 +200,7 @@ class TestFitFontToZone:
         assert len(lines) >= 1
 
     def test_titulo_muito_longo_reduz_fonte(self):
-        from scripts.books_covers import _fit_font_to_zone, TITLE_FONT_MAX, TITLE_FONT_MIN
+        from scripts.books_covers import TITLE_FONT_MAX, TITLE_FONT_MIN
         draw = self._make_draw()
         long_title = "INDUÇÕES ESTRUTURAIS PARA ALUCINAÇÕES EM GRANDES MODELOS DE LINGUAGEM"
         font_big, _, size_big = _fit_font_to_zone(
@@ -224,7 +216,7 @@ class TestFitFontToZone:
         assert size_small <= size_big
 
     def test_nunca_abaixo_do_minimo(self):
-        from scripts.books_covers import _fit_font_to_zone, TITLE_FONT_MIN
+        from scripts.books_covers import TITLE_FONT_MIN
         draw = self._make_draw()
         # Altura ínfima — deve retornar o mínimo sem lançar exceção
         _, _, size = _fit_font_to_zone(

@@ -63,7 +63,6 @@ extend-exclude = [
     "scripts/fidelity_checker.py",
     "scripts/bible_aligner.py",
     # Módulos e testes legados fora do escopo desta refatoração (ratchet gradual)
-    "scripts/covers.py",
     "scripts/html2md.py",
     "scripts/indexer.py",
     "scripts/kindle_validator.py",
@@ -73,7 +72,6 @@ extend-exclude = [
     "scripts/rag.py",
     "scripts/salopdoc_adapter.py",
     "scripts/spellchecker",
-    "tests/test_covers.py",
     "tests/test_indexer.py",
     "tests/test_kindle_validator.py",
     "tests/test_md2epub.py",

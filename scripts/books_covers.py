@@ -17,10 +17,11 @@ Variantes responsivas (geradas em tempo de build pela leia-me/api):
   - desktop: 1696 px de largura
 """
 
-import os
 import re
 from pathlib import Path
-from PIL import Image, ImageDraw, ImageFont, ImageFilter
+
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
+
 from scripts.utils import parse_markdown_file
 
 # ── Resolução canônica ─────────────────────────────────────────────────────────
